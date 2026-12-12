@@ -2,6 +2,29 @@
 
 把字体文件拖进浏览器，立刻告诉你它**属于哪个字符集**：GB2312 / GBK / Big5 / 日文 / 韩文，覆盖多少、缺哪些字。
 
+## 功能
+
+- 四条依据一起判：`cmap` 实测码点 + `OS/2.ulCodePageRange` + `cmap` 子表编码 + GSUB 语言标签
+- 内置 10 个字符集的码点表（ASCII / Latin-1 / GB2312-80 / GBK / Big5 / Big5-HKSCS / JIS X 0208 / Shift-JIS / KS X 1001 / UHC）
+- 每个字体出结论 + 覆盖条 + 缺失字数 + 示例文字，可一键复制结论
+- 纯本地运算，字体不上传
+
+## 安装
+
+- **在线版**：<https://bttlimit.github.io/font-charset-checker/>
+- **离线**：下载 `index.html` 双击打开，或 clone 仓库直接开。
+
+## 使用
+
+- 把 `.ttf` / `.otf` / `.ttc` / `.otc` / `.woff` 拖进框里（支持一次多个，也可以点框选文件）。
+- 看结论和覆盖条；展开「示例」可以直接看这个字体渲染出来的效果。
+- WOFF2 不支持（需要 brotli 解压），先转成 ttf/otf。
+
+<details>
+<summary>详细说明（原有内容）</summary>
+
+把字体文件拖进浏览器，立刻告诉你它**属于哪个字符集**：GB2312 / GBK / Big5 / 日文 / 韩文，覆盖多少、缺哪些字。
+
 单文件网页，纯本地运算，字体不会上传到任何地方。
 
 **在线使用**：<https://bttlimit.github.io/font-charset-checker/>
@@ -55,3 +78,5 @@
 ## 许可
 
 [MIT](LICENSE)
+
+</details>
